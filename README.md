@@ -4,6 +4,8 @@ A local question-answering app over Dr. B.R. Ambedkar's *Writings and Speeches, 
 
 Everything runs on your own computer through Ollama. No API key is needed.
 
+DEMO VIDEO LINK: https://youtu.be/2pDUzg37UDw?si=PCCgY2YwSjD24HAJ
+
 ## Features
 
 - Hybrid retrieval: semantic search (ChromaDB with BGE embeddings) and keyword search (BM25), merged with reciprocal rank fusion
