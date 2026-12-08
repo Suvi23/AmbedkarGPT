@@ -14,6 +14,9 @@ Everything runs on your own computer through Ollama. No API key is needed.
 - Streamlit chat interface with a "View source passages" panel
 - Evaluation: a 25-question test set with page checks, plus RAGAS scoring
 
+<img width="1920" height="929" alt="AmbedkarGPT interface SS1" src="https://github.com/user-attachments/assets/551677d6-a4ba-4328-8168-5ff30d0a14bb" />
+
+
 ## Project status
 
 | Phase | Status |
@@ -113,6 +116,9 @@ This runs the 25 test questions and writes `evaluation_results.csv`. The questio
 - `phrase_search` (6 questions): expected pages come from a keyword search of the PDF
 - `unanswerable` (5 questions): topics the book does not cover, which should be refused
 
+  <img width="1275" height="780" alt="image" src="https://github.com/user-attachments/assets/c7c49b48-8d33-4b9d-88a7-746ef252c311" />
+
+
 ### RAGAS scoring
 
 RAGAS needs its own environment because its packages conflict with the main one. There are two steps.
@@ -161,6 +167,9 @@ Results from `evaluation_results_before_threshold.csv`:
 ### RAGAS
 
 *Full run pending.* The scoring pipeline has run on 2 questions and works. That run is a pipeline check only and is not reported as a result.
+
+<img width="1265" height="689" alt="RAGA eval SS" src="https://github.com/user-attachments/assets/4c38caed-b069-42b7-ac12-a9b92191a580" />
+
 
 ### Manual review
 
