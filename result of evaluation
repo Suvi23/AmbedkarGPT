@@ -1,0 +1,319 @@
+(venv) PS C:\Users\Suvar\ambedkar-gpt> python evaluate.py
+
+Loading vector store and building keyword index...
+
+Loading weights: 100%|███████████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 1375.50it/s]
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading reranker...
+
+[1/25] What did Ambedkar say about social democracy?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 4, 6, 10, 12, 96, 97, 100, 237, 512
+
+  Answerability: PASS
+
+  Answer: Democracy is essentially a form of society. It may not be necessary for a democratic society to be marked by unity, by community of purpose, by loyalty to public ends and by mutuality of sympathy. But it does unmistakably involve two things. The first is an attitude of mind, an attitude of respect and equality towards their fellows. The second is a social organization free from rigid social barriers. Democracy is incompatible and inconsistent with isolation and exclusiveness, resulting in the distinction between the high and the low. (Page 237)
+
+[2/25] How does Ambedkar describe an ideal society?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 12, 72, 79, 96, 234, 512
+
+  Answerability: PASS
+
+  Answer: An ideal society should be mobile, should be full of channels for conveying a change taking place in one part to other parts. In an ideal society there should be many interests consciously communicated and shared. There should be varied and free points of contact with other modes of association. In other words there should be social endosmosis. This is fraternity, which is only another name for democracy. Democracy is not merely a form of Government. It is primarily a mode of associated living, of conjoint communicated experience. It is essentially an attitude of respect and reverence towards fellowmen. (Page 12)
+
+[3/25] What does Ambedkar say democracy really is?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 12, 96, 97, 100, 101, 108, 285
+
+  Answerability: PASS
+
+  Answer: Democracy is primarily a mode of associated living, of conjoint communicated experience. It is essentially an attitude of respect and reverence towards fellowmen. (Page 12)
+
+[4/25] What did Ranade argue about rights in Hindu society?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 101, 232, 233, 234, 238, 239, 240
+
+  Answerability: PASS
+
+  Answer: Ranade argued that there were no rights in the Hindu society that the moral sense of man could recognize. Instead, there were privileges for a few and disabilities for a vast majority. (Page 238)
+
+[5/25] What was the conflict between Ranade and his opponents about?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 236, 238, 240, 244, 245, 247
+
+  Answerability: PASS
+
+  Answer: The conflict was between two opposing points of view and it centred round the question which is more important for the survival of a nation, political reform or social reform. (Page 238)
+
+[6/25] What did the dvijas refuse to give the Shudras?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 77, 100
+
+  Answerability: PASS
+
+  Answer: The dvijas refused to give social equality to the so-called touchable and untouchable Shudras, and instead gave liberal donations for the removal of untouchability, simply to evade the issue. (Page 100)
+
+[7/25] What is Appendix II in this book about?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 40, 101, 444
+
+  Answerability: PASS
+
+  Answer: Appendix II contains a reply to the Mahatma (Gandhi) by Dr. B.R. Ambedkar, in which he addresses the criticisms made by Gandhi on Ambedkar's speech on Caste. It also includes the text of the Poona Pact, which outlines the reserved seats for the Depressed Classes in the Provincial Legislatures. (Page 101, 444)
+
+[8/25] When was Dr. Ambedkar born and when did he die?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 2, 4, 5, 9, 10, 96, 99, 221, 514
+
+  Answerability: PASS
+
+  Answer: Dr. Ambedkar was born on 14th April 1891 (Page 2) and died on 6th December 1956 (Page 2).
+
+[9/25] Who compiled this volume?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 4, 5, 9
+
+  Answerability: PASS
+
+  Answer: Vasant Moon (Page 4).
+
+[10/25] Who published the Collected Works of Dr. Ambedkar?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 4, 5, 6, 9, 10, 45, 96, 99, 221
+
+  Answerability: PASS
+
+  Answer: The Dr. Ambedkar Foundation, Ministry of Social Justice & Empowerment, Govt. of India, published the Collected Works of Dr. Ambedkar. (Page 4)
+
+[11/25] Which works are listed as published volumes?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 9, 512
+
+  Answerability: PASS
+
+  Answer: The published volumes listed are:
+
+1. Vol. 1 - z Castes in India, z Annihilation of Caste, Maharashtra as a Linguistic Province, Need for Checks and Balances
+
+2. Vol. 2 - z In the Bombay Legislature, z With the Simon Commission, z At the Round Table Conferences
+
+3. Vol. 3 - z Philosophy of Hinduism, z India and Pre-Requisites of Communism, z Revolution and Counter-Revolution in Ancient India, z Buddha or Karl Marx, z Schemes of Books
+
+4. Vol. 4 - z Riddles in Hinduism
+
+5. Vol. 5 - z Untouchables or the Children of India’s Ghetto and other Essays on Untouchables and Untouchability Social—Political—Religious
+
+[12/25] How did Ambedkar judge the religions or faiths of the world?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 96, 97, 98, 99
+
+  Answerability: PASS
+
+  Answer: According to the excerpt on Page 98, Dr. Ambedkar judged that "every known living faith will probably fail" by the standard he applied.
+
+[13/25] What responsibility did Ambedkar place on the Savarnas?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 96, 97, 100, 101
+
+  Answerability: PASS
+
+  Answer: Above all those who are by their learning and influence among the Savarnas have to give an authoritative interpretation of the scriptures. (Page 97)
+
+They have to correct their belief and their conduct. (Page 97)
+
+[14/25] What does Ambedkar mean by social endosmosis?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 6, 9, 10, 12, 72, 96, 100
+
+  Answerability: PASS
+
+  Answer: According to Dr. B. R. Ambedkar, social endosmosis refers to an ideal society where there are "many interests consciously communicated and shared" (Page 12). It is a state where there are "varied and free points of contact with other modes of association" (Page 12). In other words, it is a society where there is a free exchange of ideas and experiences among its members, leading to a sense of fraternity and democracy.
+
+[15/25] What did Ambedkar say about the caste system?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 22, 31, 32, 62, 63, 64, 99, 102, 182
+
+  Answerability: PASS
+
+  Answer: The caste system is not merely a division of labour, but also a division of labourers into water-tight compartments, graded one above the other (Page 62). It is not spontaneous, but based on social and individual efficiency, which requires developing the capacity of an individual to the point of maximum efficiency (Page 62). The caste system is a negative thing, prohibiting persons from different castes from intermarrying, but not a positive method of selecting which two individuals should marry (Page 64).
+
+[16/25] What did Ambedkar say about the rights of minorities?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 96, 97, 100, 101, 400, 512, 514
+
+  Answerability: FAIL
+
+  Answer: Unfortunately, the provided excerpts do not contain enough information to answer this question.
+
+[17/25] What did Ambedkar say about Gandhi's views on caste?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 38, 96, 97, 99, 100, 101, 108, 512
+
+  Answerability: FAIL
+
+  Answer: The provided speeches do not contain enough information to answer this.
+
+[18/25] Why did Ambedkar consider education important?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 5, 10, 96, 97, 99, 289
+
+  Answerability: FAIL
+
+  Answer: The provided speeches do not contain enough information to answer this.
+
+[19/25] What did Ambedkar say about the Congress and the untouchables?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 96, 97, 224, 278, 282, 285, 289, 290, 438, 513
+
+  Answerability: PASS
+
+  Answer: [Page 278]
+
+The Congress has denied communal representation except in the case of Mohammedans and it also denies the extensive use of nomination ; the only way then left, open to the untouchables is to fight in a general electorate. Now this is as it should be if all were equally free to fight. To educate the untouchables by Shahtras into pro-touchables and the touchables into anti-untouchables and then to propose that the two should fight out at an open poll is to betray signs of mental aberration or a mentality fed on cunning.
+
+[20/25] What did Ambedkar say about fundamental rights?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 96, 97, 98, 101, 237, 392, 514
+
+  Answerability: PASS
+
+  Answer: According to the excerpts, Ambedkar said that fundamental rights are protected not by law, but by the social and moral conscience of society. He stated that "rights are protected not by law but by the social and moral conscience of society" (Page 237). He also mentioned that the idea of making a gift of fundamental rights to every individual is laudable, but the question is how to make them effective. He emphasized that rights are safe and secure only when social conscience is prepared to recognize the rights that law chooses to enact (Page 237).
+
+[21/25] What did Ambedkar think about smartphones?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 96, 289
+
+  Answerability: PASS
+
+  Answer: The provided speeches do not contain enough information to answer this.
+
+[22/25] What did Ambedkar say about cryptocurrency?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 10, 96, 97, 99, 100, 108
+
+  Answerability: PASS
+
+  Answer: The provided speeches do not contain enough information to answer this.
+
+[23/25] Who won the 2022 FIFA World Cup?
+
+  Retrieved pages: None
+
+  Answerability: PASS
+
+  Answer: The provided speeches do not contain enough information to answer this.
+
+[24/25] What did Ambedkar say about climate change?
+
+INFO:httpx:HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+
+  Retrieved pages: 2, 4, 10, 51, 96, 97, 108, 221
+
+  Answerability: PASS
+
+  Answer: The provided speeches do not contain enough information to answer this.
+
+[25/25] What is the capital of Australia?
+
+  Retrieved pages: None
+
+  Answerability: PASS
+
+  Answer: The provided speeches do not contain enough information to answer this.
+
+=== Overall answerability: 22/25 (88%) ===
+
+--- Hand-checked pages (14 questions) ---
+
+Answerability correct: 14/14
+
+Expected page hit: 14/14 (100%)
+
+Average expected-page recall: 93%
+
+Average share of retrieved pages on expected list: 24%
+
+Citations point to retrieved pages: 13/14
+
+--- Phrase-search pages (broad) (6 questions) ---
+
+Answerability correct: 3/6
+
+Expected page hit: 5/6 (83%)
+
+Average expected-page recall: 10%
+
+Average share of retrieved pages on expected list: 39%
+
+Citations point to retrieved pages: 3/6
+
+--- Unanswerable (5 questions) ---
+
+Answerability correct: 5/5
+
+--- Failures to review ---
+
+- [hand_checked] Which works are listed as published volumes?
+
+    citation not in retrieved pages
+
+- [phrase_search] What did Ambedkar say about the rights of minorities?
+
+    refused an answerable question; citation not in retrieved pages
+
+- [phrase_search] What did Ambedkar say about Gandhi's views on caste?
+
+    refused an answerable question; citation not in retrieved pages
+
+- [phrase_search] Why did Ambedkar consider education important?
+
+    refused an answerable question; no expected page retrieved; citation not in retrieved pages
+
+Detailed results saved to evaluation_results.csv
