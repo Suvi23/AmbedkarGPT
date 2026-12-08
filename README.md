@@ -26,7 +26,7 @@ Everything runs on your own computer through Ollama. No API key is needed.
 | 3. Hybrid retrieval and reranking | Done |
 | 4. Grounded answers with citations | Done |
 | 5. Streamlit app | Done |
-| 6. Evaluation | Keyword evaluation done. Threshold re-run pending. RAGAS set up and tested on 2 questions, full run pending. Manual review pending. |
+| 6. Evaluation | Keyword evaluation done. Threshold 0.10 re-run. RAGAS set up and tested on 2 questions, full run pending. Manual review pending. |
 
 ## Project structure
 
