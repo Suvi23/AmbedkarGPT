@@ -220,18 +220,15 @@ The flags are candidates for review, not confirmed hallucinations. Refusals are 
 
 ### Manual review
 
-Review of the 20 answerable questions, recorded in `evaluation_results.csv`:
+Each of the 20 answerable questions was checked against the cited pages of the book. The answers are from `ragas_answers_cache.json`, generated with the final threshold of 0.10.
 
-- Faithful to the book: `[X]/20`
-- Mean relevance rating (1 to 5): `[X.X]`
-- Citation points to a page that contains the answer: `[X]/20`
+- Faithful to the book: `15/17` answered questions (the 3 refused questions are not rated for faithfulness)
+- Citation points to a page that contains the answer: `16/17` answered questions
+- Mean relevance rating (1 to 5, all 20 questions, refusals rated 1): `3.85`
 
-Known outcomes from the review:
-
-- Ranade conflict (Q5): not faithful. The answer says "political reform or social reform". The book says "political freedom or strong moral fiber".
-- Published volumes (Q11): the answer includes PDF artefacts ("z") and no page citation.
-
-All 7 flagged answers from the embedding check were checked against the book.
+Known failures from the review:
+- Published volumes (Q11): the list contains PDF artefacts ("z") and gives no page citation.
+- Religions (Q12): the answer describes Ambedkar's standard in words not supported by page 98.
 
 ### RAGAS
 
