@@ -173,6 +173,18 @@ None (0.0)	21/25	13/14 (93%)	3/6	5/5	Passages retrieved, refused by model
 0.10	22/25	14/14 (100%)	3/6	5/5	None
 
 
+At 0.50, pages 237 and 238 fell below the cutoff, which explains the lost social democracy and fundamental rights passages. At 0.10 they are back. I haven't checked their exact scores, so that explanation is an inference from the results.
+
+What 0.10 actually does: It removes only near-zero passages, which here means the two clearly off-topic questions. The other unanswerable questions (smartphones, cryptocurrency, climate) still retrieve passages with scores of 0.66 to 0.78, and the model refuses them. The README should describe the threshold that way.
+
+Check these before the manual review
+
+Q11 (published volumes): The answer has "z" artefacts from the PDF, lists volumes that differ from the earlier run, and gives no page citation. Check pages 9 and 512. If the list is wrong, record it as a faithfulness failure. It is probably best described as a known weakness in the README.
+Q20 (fundamental rights): The quote "rights are protected not by law but by the social and moral conscience of society" may not be verbatim. Compare it with page 237. If the wording differs, mark faithfulness NO.
+Q1 (social democracy): Check the sentences quoted from page 237 against the book. The answer is now different from the one in your demo video.
+Q5 (Ranade conflict): Still wrong. The answer says "political reform or social reform," but the book says political freedom or moral fiber. Mark faithfulness NO.
+Q15 (caste system): Check that the "negative thing... prohibiting intermarriage" sentence is on page 64.
+
 
 ### RAGAS
 
