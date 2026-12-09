@@ -166,6 +166,14 @@ Results from `evaluation_results_before_threshold.csv`:
 
 *To be added after running `python evaluate.py` with `MIN_RELEVANCE_SCORE = 0.50`.* The expected change: the FIFA World Cup and Australia capital questions show no retrieved pages. Answerable results should not change.
 
+
+Threshold	Overall	Hand-checked hit	Phrase-search answerable	Unanswerable	FIFA / Australia
+None (0.0)	21/25	13/14 (93%)	3/6	5/5	Passages retrieved, refused by model
+0.50	21/25	12/14 (86%)	2/6	5/5	None
+0.10	22/25	14/14 (100%)	3/6	5/5	None
+
+
+
 ### RAGAS
 
 *Full run pending.* The scoring pipeline has run on 2 questions and works. That run is a pipeline check only and is not reported as a result.
